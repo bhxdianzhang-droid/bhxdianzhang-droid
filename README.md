@@ -29,14 +29,21 @@ As a research assistant, I worked on graph learning ([H4G](https://github.com/bh
 
 </details>
 
-### 2025–2026 · RL series
+### RL series
 
-[PolyMind](https://github.com/bhxdianzhang-droid/PolyMind) explores how agents reason across multiple paths. [SDV](https://github.com/bhxdianzhang-droid/SpectralDataValuation) estimates what a model can learn from each training example. [CoFlow](https://github.com/bhxdianzhang-droid/CoFlow) studies which examples work well together during fine-tuning.
+**2025–2026** · [PolyMind](https://github.com/bhxdianzhang-droid/PolyMind) explores how agents reason across multiple paths.
+
+**2026–2027** · [SDV](https://github.com/bhxdianzhang-droid/SpectralDataValuation) estimates what a model can learn from each training example. [CoFlow](https://github.com/bhxdianzhang-droid/CoFlow) studies which examples work well together during fine-tuning.
 
 <details>
 <summary>Full titles and code</summary>
 
+**2025–2026**
+
 - PolyMind: Exploring Width Scaling for Reflective Reasoning in Language Agents · [Code](https://github.com/bhxdianzhang-droid/PolyMind)
+
+**2026–2027**
+
 - Spectral Data Valuation: What Data Teaches in the Model's Information Geometry · [Code](https://github.com/bhxdianzhang-droid/SpectralDataValuation)
 - CoFlow: Stabilizing LLM Instruction Tuning via Gradient Flow Compatible Data Selection · [Code](https://github.com/bhxdianzhang-droid/CoFlow)
 
