@@ -1,8 +1,10 @@
 ## Research and open-source code
 
-### 2022–2023 · Early RA work
+### 2022–2023 · Graph series (RA)
 
-As a research assistant, I worked on graph learning ([H4G](https://github.com/bhxdianzhang-droid/H4G), [G²rammar](https://github.com/bhxdianzhang-droid/G2rammar), and [GraphRefiner](https://github.com/bhxdianzhang-droid/GraphRefiner)), story generation ([FossilWriter](https://github.com/bhxdianzhang-droid/FossilWriter)), and knowledge sharing among agents ([D³MAS](https://github.com/bhxdianzhang-droid/D3MAS)).
+**What can a model learn from graph structure beyond the features of individual nodes?** I explored this question by using graphs to classify nodes, model relationships in stories, and guide knowledge sharing among agents.
+
+[H4G](https://github.com/bhxdianzhang-droid/H4G) · [G²rammar](https://github.com/bhxdianzhang-droid/G2rammar) · [GraphRefiner](https://github.com/bhxdianzhang-droid/GraphRefiner) · [FossilWriter](https://github.com/bhxdianzhang-droid/FossilWriter) · [D³MAS](https://github.com/bhxdianzhang-droid/D3MAS)
 
 <details>
 <summary>Paper titles, venues, and code</summary>
@@ -17,7 +19,9 @@ As a research assistant, I worked on graph learning ([H4G](https://github.com/bh
 
 ### 2024–2025 · Hyper series
 
-[HyperAgent](https://github.com/bhxdianzhang-droid/HyperAgent) uses hypergraphs to model groups of agents. [EvoHyper](https://github.com/bhxdianzhang-droid/EvoHyper) explores how these groups evolve, [HyperBalance](https://github.com/bhxdianzhang-droid/HyperBalance) studies communication reliability, and [HyperMAS](https://github.com/bhxdianzhang-droid/HyperMAS) focuses on how agents learn to collaborate.
+Three pairwise conversations and one group discussion can produce the same graph. **How can hypergraphs capture who works together and how those groups change with the task?**
+
+[HyperAgent](https://github.com/bhxdianzhang-droid/HyperAgent) · [EvoHyper](https://github.com/bhxdianzhang-droid/EvoHyper) · [HyperBalance](https://github.com/bhxdianzhang-droid/HyperBalance) · [HyperMAS](https://github.com/bhxdianzhang-droid/HyperMAS)
 
 <details>
 <summary>Paper titles, venues, and code</summary>
@@ -31,9 +35,17 @@ As a research assistant, I worked on graph learning ([H4G](https://github.com/bh
 
 ### RL series
 
-**2025–2026** · [PolyMind](https://github.com/bhxdianzhang-droid/PolyMind) explores how agents reason across multiple paths.
+#### 2025–2026 · Exploring multiple reasoning paths
 
-**2026–2027** · [SDV](https://github.com/bhxdianzhang-droid/SpectralDataValuation) estimates what a model can learn from each training example. [CoFlow](https://github.com/bhxdianzhang-droid/CoFlow) studies which examples work well together during fine-tuning.
+After studying how to group agents, I turned to how they should spend a shared reasoning budget. **When is it better to explore several paths than to pursue one in depth?**
+
+[PolyMind](https://github.com/bhxdianzhang-droid/PolyMind)
+
+#### 2026–2027 · Selecting training data
+
+I extended the question of how to spend limited compute from inference to training. **As the model learns, which examples are worth training on next, and which work well together?**
+
+[SDV](https://github.com/bhxdianzhang-droid/SpectralDataValuation) · [CoFlow](https://github.com/bhxdianzhang-droid/CoFlow)
 
 <details>
 <summary>Full titles and code</summary>
